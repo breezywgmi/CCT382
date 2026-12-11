@@ -32,6 +32,7 @@ A spell cast from the Milestone 1 character. Open `Assets/Scenes/Milestone1_Gym.
 - Feedback: particle bursts, hit flash and squash on the dummies, and sounds with random pitch and volume
 - HUD: energy bar, cooldown bar, combo counter, and defeated counter
 - Post-mortem PDF: [CCT382_Milestone2_PostMortem.pdf](CCT382_Milestone2_PostMortem.pdf)
+- 30-second video: [Watch the Milestone 2 video](https://drive.google.com/file/d/1qVuEeNQTBXUA6A9rln4JFd6o6YtihOMD/view?usp=sharing)
 - Re-create the scene objects any time with the menu item Milestone 2 > Set Up Hero Mechanic
 
 ## Credits
