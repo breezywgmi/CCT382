@@ -36,6 +36,15 @@ A spell cast from the Milestone 1 character. Open `Assets/Scenes/Milestone1_Gym.
 - 30-second video: [Watch the Milestone 2 video](https://drive.google.com/file/d/1qVuEeNQTBXUA6A9rln4JFd6o6YtihOMD/view?usp=sharing)
 - Re-create the scene objects any time with the menu item Milestone 2 > Set Up Hero Mechanic
 
+## Milestone 3: Encounter AI (Stealth Hall)
+A stealth level with three guards, built on the Milestone 1 character and the Milestone 2 spell. Open `Assets/Scenes/Milestone3_Encounter.unity` and press Play. Reach the green plate in the far room.
+- Guards run a state machine: Patrol, Alert, Investigate, Chase, Attack. State shows as body colour, a label, a detection meter and a vision cone
+- Hide behind low walls by crouching (crouching halves how far guards can see). Tall walls fully block sight
+- Navigation: baked NavMesh, a jump link across a trench in the west doorway, and a sliding barrier in the east doorway that carves the NavMesh while closed
+- You can fight back with the Arcane Burst spell (Right Mouse or E). Being caught or falling sends you back to the start
+- Post-mortem PDF: [CCT382_Milestone3_PostMortem.pdf](CCT382_Milestone3_PostMortem.pdf)
+- Re-create the scene any time with the menu item Milestone 3 > Build Encounter Scene
+
 ## Credits
 - "Eve" character by J. Gonzales, and the "Jumping" and "Crouched Walking" animations, from Mixamo (https://www.mixamo.com/#/?page=1&query=eve&type=Character)
 - Idle, walk and run animations: SazenGames Skeleton animation pack for Unity
