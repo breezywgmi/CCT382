@@ -137,7 +137,7 @@ public static class Milestone3Setup
 
         // ---- start point, waypoints, guards ----
         GameObject start = new GameObject("PlayerStart");
-        start.transform.position = new Vector3(0f, 0f, -13f);
+        start.transform.position = new Vector3(0f, 0f, -10.5f);
         start.transform.rotation = Quaternion.identity;
 
         HealthSO health = AssetDatabase.LoadAssetAtPath<HealthSO>("Assets/Scripts/Lab3/PlayerHealth.asset");
@@ -160,6 +160,9 @@ public static class Milestone3Setup
             motor.transform.SetPositionAndRotation(start.transform.position, start.transform.rotation);
             if (cc != null) cc.enabled = true;
         }
+
+        if (Camera.main != null && Camera.main.GetComponent<CameraObstructionFix>() == null)
+            Camera.main.gameObject.AddComponent<CameraObstructionFix>();
 
         Text msg = MakeMessage();
         GameObject mgrGo = new GameObject("EncounterManager");
