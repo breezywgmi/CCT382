@@ -4,7 +4,7 @@ using UnityEngine;
 /// A practice target. Flashes and squashes when hit, disappears when its health runs out,
 /// and comes back after a short delay. Reports defeats through shared ScriptableObjects.
 /// </summary>
-public class TargetDummy : MonoBehaviour
+public class TargetDummy : MonoBehaviour, IDamageable
 {
     public float maxHealth = 100f;
     public float flashTime = 0.15f;
@@ -52,6 +52,8 @@ public class TargetDummy : MonoBehaviour
             baseScale.y * (1f - 0.25f * punch),
             baseScale.z * (1f + 0.2f * punch));
     }
+
+    public Vector3 Position { get { return transform.position; } }
 
     /// <summary>Returns true if this hit defeated the dummy.</summary>
     public bool TakeHit(float damage, Color hitFlash)

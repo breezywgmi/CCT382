@@ -133,13 +133,13 @@ public class SpellCaster : MonoBehaviour
         bool anyDefeated = false;
         for (int i = 0; i < count; i++)
         {
-            TargetDummy dummy = hitBuffer[i].GetComponentInParent<TargetDummy>();
-            if (dummy == null) continue;
+            IDamageable target = hitBuffer[i].GetComponentInParent<IDamageable>();
+            if (target == null) continue;
             dummiesHit++;
-            if (dummy.TakeHit(spell.damage, spell.hitFlashColor))
+            if (target.TakeHit(spell.damage, spell.hitFlashColor))
             {
                 anyDefeated = true;
-                SpawnBurst(dummy.transform.position + Vector3.up, 1.6f, spell.hitFlashColor, spell.burstParticles * 2);
+                SpawnBurst(target.Position + Vector3.up, 1.6f, spell.hitFlashColor, spell.burstParticles * 2);
             }
         }
 

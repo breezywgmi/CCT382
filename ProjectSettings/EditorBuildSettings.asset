@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Milestone1_Gym.unity
-    guid: 7ebd2f660060d49ce958932882c6c043
+    path: Assets/Scenes/Milestone3_Encounter.unity
+    guid: ecb6a8ca3f5bc4011927748cc89138c3
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
