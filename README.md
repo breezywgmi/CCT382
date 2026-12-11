@@ -43,6 +43,8 @@ A stealth level with three guards, built on the Milestone 1 character and the Mi
 - Navigation: baked NavMesh, a jump link across a trench in the west doorway, and a sliding barrier in the east doorway that carves the NavMesh while closed
 - You can fight back with the Arcane Burst spell (Right Mouse or E). Being caught or falling sends you back to the start
 - Post-mortem PDF: [CCT382_Milestone3_PostMortem.pdf](CCT382_Milestone3_PostMortem.pdf)
+- Build (Mac, zipped): [Download the Milestone 3 build](https://drive.google.com/file/d/1LSHBn7NYQwkOrUYcsT0T5LMqV1AvY-Mj/view?usp=sharing)
+- 30-second video: [Watch the Milestone 3 video](https://drive.google.com/file/d/1a9O3MSy_UhOASMsONVGQ-L4T71yhk-dy/view?usp=sharing)
 - Re-create the scene any time with the menu item Milestone 3 > Build Encounter Scene
 
 ## Credits
