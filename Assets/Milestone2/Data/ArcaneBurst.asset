@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86239e4b00d8d42b78e15eb77c2de5ec, type: 3}
+  m_Name: ArcaneBurst
+  m_EditorClassIdentifier: Assembly-CSharp::SpellSO
+  spellName: Arcane Burst
+  damage: 25
+  radius: 2.6
+  castDistance: 2.4
+  heightOffset: 1
+  cooldown: 0.9
+  energyCost: 20
+  energyRegenPerSecond: 12
+  comboWindow: 1.6
+  castPitchRange: {x: 0.9, y: 1.15}
+  castVolumeRange: {x: 0.7, y: 1}
+  hitPitchRange: {x: 0.85, y: 1.2}
+  hitVolumeRange: {x: 0.6, y: 1}
+  castClipOverride: {fileID: 0}
+  hitClipOverride: {fileID: 0}
+  burstColor: {r: 0.45, g: 0.85, b: 1, a: 1}
+  hitFlashColor: {r: 1, g: 1, b: 1, a: 1}
+  burstParticles: 45
+  burstSpeed: 5
+  burstSize: 0.35
+  burstLifetime: 0.6

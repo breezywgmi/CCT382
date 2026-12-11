@@ -24,6 +24,16 @@ A third-person character controller in a grey-box test course, made in Unity 6 (
 - Build: [Download the Mac build](https://drive.google.com/file/d/1SEPuZMiJvpy3w6Ph0F09v4xGynAtY6e_/view?usp=drive_link)
 - 30-second video: [Watch the video](https://drive.google.com/file/d/1M6Zjlm9xax3auWOJLSqM2hvrhtNme3wT/view?usp=drive_link)
 
+## Milestone 2: Hero Mechanic (Arcane Burst)
+A spell cast from the Milestone 1 character. Open `Assets/Scenes/Milestone1_Gym.unity` and press Play, then run up to the orange dummies.
+- Cast: Right Mouse, E, or gamepad west button
+- Costs energy and has a cooldown; hitting dummies builds a combo, and four hits defeat one
+- Data-driven: all spell numbers live in `Assets/Milestone2/Data/ArcaneBurst.asset` (a ScriptableObject), with shared values and events as ScriptableObjects too
+- Feedback: particle bursts, hit flash and squash on the dummies, and sounds with random pitch and volume
+- HUD: energy bar, cooldown bar, combo counter, and defeated counter
+- Post-mortem PDF: [CCT382_Milestone2_PostMortem.pdf](CCT382_Milestone2_PostMortem.pdf)
+- Re-create the scene objects any time with the menu item Milestone 2 > Set Up Hero Mechanic
+
 ## Credits
 - "Eve" character by J. Gonzales, and the "Jumping" and "Crouched Walking" animations, from Mixamo (https://www.mixamo.com/#/?page=1&query=eve&type=Character)
 - Idle, walk and run animations: SazenGames Skeleton animation pack for Unity
