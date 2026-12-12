@@ -98,4 +98,4 @@ Docs/                     GIFs and screenshots used in this README and the repor
 ## Credits
 - "Eve" character by J. Gonzales, and the "Jumping" and "Crouched Walking" animations, from Mixamo (https://www.mixamo.com/#/?page=1&query=eve&type=Character)
 - Idle, walk and run animations: SazenGames Skeleton animation pack for Unity
-- Code, scene setup and documentation were written with the help of Claude (Anthropic), directed and tested by the author
+- Code, scene setup, and documentation were completed by the author with guidance and assistance from Claude (Anthropic). All implementation decisions, testing, and final work were carried out by the author.
