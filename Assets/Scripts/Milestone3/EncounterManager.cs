@@ -17,12 +17,15 @@ public class EncounterManager : MonoBehaviour
     public Text messageText;
     public float messageTime = 2.5f;
 
+    private HealthTextDisplay healthHud;
+    private float shownHealth = -1f;
     private float messageUntil;
     private bool resetting;
 
     private void Start()
     {
         if (player == null) player = FindAnyObjectByType<PlayerMotor>();
+        healthHud = FindAnyObjectByType<HealthTextDisplay>();
         if (playerHealth != null) playerHealth.currentHealth = playerHealth.maxHealth;
         ShowMessage("Reach the glowing plate. Use cover. Crouch to be harder to see.", 5f);
     }
@@ -30,6 +33,13 @@ public class EncounterManager : MonoBehaviour
     private void Update()
     {
         if (player == null) return;
+
+        // Keep the Lab 3 health text in step with guard damage.
+        if (healthHud != null && playerHealth != null && !Mathf.Approximately(playerHealth.currentHealth, shownHealth))
+        {
+            shownHealth = playerHealth.currentHealth;
+            healthHud.Refresh();
+        }
 
         if (playerHealth != null && playerHealth.currentHealth <= 0f)
         {
