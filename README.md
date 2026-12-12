@@ -7,6 +7,7 @@ Three milestones in one Unity project: a third-person **character controller**, 
 ## Deliverables
 | Item | Link |
 |---|---|
+| Showreel video (1:18, 1080p) | [Watch](https://drive.google.com/file/d/1mBUhXTRweu7qquYTSQxpF5dg72Gr7tsM/view?usp=sharing) |
 | Milestone 1 post-mortem | [CCT382_Milestone1_PostMortem.pdf](CCT382_Milestone1_PostMortem.pdf) |
 | Milestone 2 post-mortem | [CCT382_Milestone2_PostMortem.pdf](CCT382_Milestone2_PostMortem.pdf) |
 | Milestone 3 post-mortem | [CCT382_Milestone3_PostMortem.pdf](CCT382_Milestone3_PostMortem.pdf) |
